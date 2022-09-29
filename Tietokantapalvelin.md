@@ -24,11 +24,11 @@ Täydellinen konfiguraatio löytyy [tästä](https://github.com/raision-seudun-k
 
 ## SQL server -palvelutilit
 Tietokantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset:
-
-|Name|Type|Description
-DBagent|User|Hallinta-agentti
-DBAnalysis|User|SQL Intergration Services (SIS)
-DBServer|User|SQL Server Database engine
+|---|---|---|
+| Name | Type |Description
+DBagent | User | Hallinta-agentti
+DBAnalysis|User | SQL Intergration Services (SIS)
+DBServer | User | SQL Server Database engine
 
 Kaikkien palvelutunnusten salasana on 'Q2werty'
 
