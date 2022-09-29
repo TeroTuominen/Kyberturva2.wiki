@@ -42,3 +42,12 @@ Tietokantapalvelimen paikalliseen palomuuriiin on tehty sääntö 'SQL Server', 
 SQL Server |  | Domain | Yes | Allow | No | Any | Any | Any | TCP | 1433 | Any | Any | Any | Any | Any | Any | 
 
 Palomuurisäännön asetukset löytyvät [tästä](https://github.com/TeroTuominen/Kyberturva2/blob/main/FirewallRuleSQLServer.txt)
+
+## SQL Server protokollat
+Palvelimella on käytössä seuraavat protokollat:
+
+|Protocol Name | Status|
+|---|---|
+Shared Memory|Enabled
+Named Pipes|Enabled
+TCP/IP|Enabled
