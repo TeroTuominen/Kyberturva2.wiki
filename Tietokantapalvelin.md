@@ -25,9 +25,12 @@ Täydellinen konfiguraatio löytyy [tästä](https://github.com/raision-seudun-k
 ## SQL server -palvelutilit
 Tietokantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset:
 
-Name Tyoe Description
+|Name|Type|Description
+DBagent|User|Hallinta-agentti
+DBAnalysis|User|SQL Intergration Services (SIS)
+DBServer|User|SQL Server Database engine
 
-DBAgent
+Kaikkien palvelutunnusten salasana on 'Q2werty'
 
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriiin on tehty sääntö 'SQL Server', joka sallii sisääntulevan liikenteen 'TCP'-porttiiin '1433'.
