@@ -20,7 +20,14 @@ Varmuuskopiot: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Bac
 Asennuksen initialisaatiotiedosto: C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112529\ConfigurationFile.ini
 
 ---
-Täydellinen konfiguraatio löytyy [tästä](https://github.com/raision-seudun-koulutuskuntayhtymä
+Täydellinen konfiguraatio löytyy [tästä](https://github.com/raision-seudun-koulutuskuntayhtymä/kyberturva2/blob/main/SQLserverconfiguration.txt)
+
+## SQL server -palvelutilit
+Tietokantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset:
+
+Name Tyoe Description
+
+DBAgent
 
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriiin on tehty sääntö 'SQL Server', joka sallii sisääntulevan liikenteen 'TCP'-porttiiin '1433'.
